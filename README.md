@@ -4,7 +4,7 @@ The specification of the `.musica` file format: a plain-text format for classica
 
 ## Status
 
-Not yet drafted. Version 0 will define:
+Version 0.1 is drafted: **[spec/musica-0.1.md](spec/musica-0.1.md)**. It defines:
 
 - **Plain text:** UTF-8, line-oriented, one measure per voice per line, so diffs are small.
 - **Semantic content:** spelled pitches, exact rational durations, explicit voices. Layout hints are kept apart from content and are optional.
@@ -18,7 +18,6 @@ Not yet drafted. Version 0 will define:
 ## Layout
 
 - `spec/`: the specification
-- `schema/`: machine-readable grammar and schema
 - `examples/`: example `.musica` files
 
 ## License

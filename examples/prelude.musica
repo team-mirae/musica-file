@@ -1,0 +1,27 @@
+musica 0.1
+title "Little Prelude"
+composer "musica examples"
+pickup 1/4
+
+part pno "Piano" instrument=piano staves=2 clefs=treble,bass
+voice rh pno staff=1 "Right hand"
+voice lh pno staff=2 "Left hand"
+key c major
+time 3/4
+tempo q=96 "Allegretto"
+
+0 rh: g4/4(!mp
+0 lh: r/4
+
+1 rh: c5/8 d5/8 e5/4 g5/4
+1 lh: c3/4 <e3 g3>/4 <e3 g3>/4
+
+2 rh: f5/4 e5/8 d5/8 c5/4)
+2 lh: d3/4 <f3 a3>/4 <f3 a3>/4
+
+at 3 rit q=72 until 4
+3 rh: {3:2 b4/8 c5/8 d5/8} e5/4!< g5/4!.
+3 lh: g2/4 <f3 g3 b3>/4 <f3 g3 b3>/4
+
+4 rh: c5/2.'ferm!p
+4 lh: <c3 g3 c4>/2.'ferm
