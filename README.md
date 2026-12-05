@@ -11,6 +11,7 @@ Not yet drafted. Version 0 will define:
 - **Stable IDs** for parts, measures, events, and spanners, so edits can target exact elements.
 - **Parts, staves and voices:** up to four voices per staff, so SATB works in closed score (two staves) or open score (four).
 - **Tempo:** marks with display text and a playback value, gradual changes (rit., accel.), metric modulation and fermatas.
+- **Tuning:** explicit declarations (temperament, just intonation with a declared tonic, or a cents table; reference pitch; offsets), down to per-note cents, so intentional mistuning is possible.
 - **Classical notation:** grace notes, tuplets, ornaments, figured bass, lyrics, transposing instruments, cue notes, ossias, and editorial markings.
 - **One canonical form**, so the same score always serializes to the same text.
 
