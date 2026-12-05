@@ -9,6 +9,8 @@ Not yet drafted. Version 0 will define:
 - **Plain text:** UTF-8, line-oriented, one measure per voice per line, so diffs are small.
 - **Semantic content:** spelled pitches, exact rational durations, explicit voices. Layout hints are kept apart from content and are optional.
 - **Stable IDs** for parts, measures, events, and spanners, so edits can target exact elements.
+- **Parts, staves and voices:** up to four voices per staff, so SATB works in closed score (two staves) or open score (four).
+- **Tempo:** marks with display text and a playback value, gradual changes (rit., accel.), metric modulation and fermatas.
 - **Classical notation:** grace notes, tuplets, ornaments, figured bass, lyrics, transposing instruments, cue notes, ossias, and editorial markings.
 - **One canonical form**, so the same score always serializes to the same text.
 
